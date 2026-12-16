@@ -9,6 +9,8 @@ const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
 const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"] });
 
 export const metadata: Metadata = {
+  // Base para que la imagen de vista previa (app/opengraph-image.png) salga con URL absoluta.
+  metadataBase: new URL("https://cotizador-cercos.vercel.app"),
   title: {
     default: "Cotizador de cercos",
     template: "%s · Cotizador de cercos",
